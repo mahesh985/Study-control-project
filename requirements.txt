@@ -1,0 +1,6 @@
+streamlit
+opencv-python
+Pillow
+pygetwindow
+pandas
+pywin32
